@@ -63,6 +63,22 @@ Welcome to the PUYA_orgel_NATURE wiki!
 
 ---
 
+## 📊 回路図・基板レイアウト・プロトタイプ
+
+私は、10年前から「Fritzing」という回路図ソフト（当時の無料版）を使い始めましたが現行バージョンには無料版が無く、古い部品の一部しか使えないため、PUYAマイコンは手動で部品を書いています。
+基板レイアウトは、片面ユニバーサル基板にジャンパも多用して配線を考えました。
+
+
+### ⚙ 回路図 (Circuit Schematic)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/966e4f2a-4537-497e-960d-8edc3a5c2fe4" alt="回路図 (Circuit Schematic)" width="80%">
+  <br>
+  <em>▲ orgel_SW_F002A_8_BTL 回路図</em>
+</p>
+<br>
+
+### 🗺 基板レイアウト (PCB Layout)
+
 ## 📐 回路図と基板構成
 16ピンの **PY32F002A** マイコンを使用しています。
 ![回路図](ここに回路図画像（orgel_SW_F002A_16_NATURE.png）のURL)
