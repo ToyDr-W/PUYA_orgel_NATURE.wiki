@@ -92,10 +92,8 @@ Welcome to the PUYA_orgel_NATURE wiki!
 ### 💡 プロトタイプは おにぎりケース
 1. **プロトタイプ**: リサイクルおもちゃは見た目のデザインも重要、可愛い おにぎりケースに組み込み。
 2. **CVDチューニング**: プロジェクトのメインソースでタッチセンスの微調整が可能。
-
+3. **省エネ・低コスト**; 開発コストはゼロ、部品代は 500円弱（ケース・電池代込み）。
 <p align="center">
-<img src="https://github.com/user-attachments/assets/36ef7815-7113-41d0-aee8-45531e684696" alt="251011_NATURE" width="45%">
-  <br>
 <img width="30%" alt="251006_NATURE_test" src="https://github.com/user-attachments/assets/94728c0f-bdd7-4268-8369-996000fa6fae">
 <img width="30%" alt="251008_NATURE" src="https://github.com/user-attachments/assets/4cf59e92-6775-41a3-8a09-04fc3db3d0bb">
   <br>
@@ -105,8 +103,9 @@ Welcome to the PUYA_orgel_NATURE wiki!
 </a>
   <br>
   <br>
-  <a href="https://youtu.be/nDzyxNxgCoU?si=-bdgiRvxjjMFzNJV">
- <img src="https://github.com/user-attachments/assets/65468f8d-1609-4c43-92fb-1ea15366466a" alt="260930_prototype" width="45%">
+  <a href="[https://youtu.be/nDzyxNxgCoU?si=-bdgiRvxjjMFzNJV"](https://youtu.be/OHc7AwMBYVM?si=gm93Tp4iBv0YjcbH)>
+<img src="https://github.com/user-attachments/assets/36ef7815-7113-41d0-aee8-45531e684696" alt="251011_NATURE" width="45%">
+  <br>
        <br>▶️ YouTubeで動作確認動画を再生する
   </a>
 </p>
@@ -119,8 +118,8 @@ Welcome to the PUYA_orgel_NATURE wiki!
 <summary>クリックして詳細を展開 / Click to view details</summary>
 
 ### 📄 更新情報
-- **2026/9/28 (Rev 1.1)**: 一部バグ修正とアップデート。
-- **2026/9/12*: 初版リリース。SW1、CdS、CVD0によるトリガー動作確認。
+- **2026/6/6 (Rev 1.1)**: 一部バグ修正とアップデート。
+- **2025/12/20*: 初版リリース。SW1、CVD0による入力操作 および LED点滅確認。
 
 </details>
 
@@ -129,11 +128,8 @@ Welcome to the PUYA_orgel_NATURE wiki!
 ## 📄 参考文献・リンク
 *※外部サイトは Ctrl（MacはCmd）キーを押しながらクリックすると別タブで開けます。*
 
-- **開発者ブログ**: [PUYA電子オルゴールVer1_4 (ADPCMをサポート) - 名張市つつじが丘おもちゃ病院 ↗](https://tutujith.blog.fc2.com/blog-entry-1077.html)
-- **解説ブログ**: [おもちゃ修理「電子カルテ」（ToyDr.わたなべ個人ブログ） ↗](https://blog.canpan.info/charts/archive/527)
-- **開発環境・基板設計ツール**: Keil MDK uVision5 / EasyEDA STD / JLCPCB
-- **EasyEDA チュートリアル**: [ 日本語での導入チュートリアル ↗ ](https://youtu.be/f1jv_B2dU3c?si=TX5pJxuUM355UPdr)
----
+- **開発者ブログ**: [PUYA電子オルゴールVer1_4 (初版) - 名張市つつじが丘おもちゃ病院 ↗](https://tutujith.blog.fc2.com/blog-entry-925.html)
+- **解説ブログ**: [おもちゃ修理「電子カルテ」（ToyDr.わたなべ個人ブログ） ↗](https://blog.canpan.info/charts/archive/497)
+- **開発環境・基板設計ツール**: Keil MDK uVision5 / Fritzing Version 0.9.4 
 
-## ⚡ CVDタッチセンスとコスト
-感度調整データおよび部材コスト（約500円設計）はブログ をご確認ください。
+---
