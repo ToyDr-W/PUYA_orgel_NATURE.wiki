@@ -39,6 +39,30 @@ Welcome to the PUYA_orgel_NATURE wiki!
 
 ---
 
+## 📂 リポジトリの構成 (格納ファイル案内)
+
+本リポジトリには、開発元である `orgel1_4` パッケージをベースとした以下のプログラムおよび設計データが格納されています。
+
+| フォルダ・ファイル名 | 内容説明 | 主要な格納ファイル・要素 |
+| :---- | :--- | :--- |
+| **PUYA_orgel_GRADUATE_F002A** | PUYA電子オルゴール Ver1.4 プロジェクトロケーション | 開発環境ルートフォルダ、共通ファイル置き場 |
+| ├── **orgel_SW_F002A__NATURE/** | 16ピン仕様マイコン用のプロジェクト環境 | `PY32F002.uvprojx`、`main.c`、`conf.bat` など |
+| ├── **Include/** | 共通のインクルード定義ファイル群 | 各種ヘッダーファイル（`.h`） |
+| └── **tool_voice/** | 音声データの変換・処理用ツール群 | `txt2asm`、`txt2c`、`wav2hex`、`wav2txt` 等と出力（Release） |
+| └── **voice_NATURE/** | 音源データの書込み用ファイル | `xxxx.wav`、`wav2hex.bat`、`wavlist.txt` など |
+| **apl_xxxx.c** | プロジェクト共通のアプリ機能ソースコード | アプリ機能別の処理ロジック |
+| **common.c** | プロジェクト共通のコア処理ソースコード | 各ピン仕様共通の処理ロジック |
+| **dev_xxxx.c** | 共通化のためのデバイス設定ソースコード | デバイス別の処理ロジック |
+| **effect_XXXX.asm** | 内蔵効果音のソースデータ | `effect_BLINKER.asm`、`effect_KANE.asm` など |
+| **enve_XXXX.asm** | オルゴール曲の減衰波形データ | `enve_EXP.asm`、`enve_TREMOLO.asm`、`enve_VIB.asm` など |
+| **func_xxxx.c** | プロジェクト共通の操作処理ソースコード | 操作別の処理ロジック |
+| **onpu_XXXX.asm** | オルゴール曲の音符データ群 | `onpu_ANPANMAN.asm` 〜 `onpu_FURUSATO.asm` など多数の楽曲データ |
+| **song_XXXX.asm** | オルゴール曲の設定ファイル群 | `song_ANPANMAN.asm` 〜 `song_FURUSATO.asm` など多数の楽曲データ |
+| **voice_XXXX.c** | 内蔵音声のソースデータ | `voice_WAN.c`、`voice_DAME.c`、`voice_CHIKO.c` などの短い音声データ |
+| **wave_XXXX.asm** | オルゴール曲の音源波形データ | `wave_SIN14.asm`、`wave_RING3.asm`、`wave_SHEPARD.asm` など |
+
+---
+
 ## 📐 回路図と基板構成
 16ピンの **PY32F002A** マイコンを使用しています。
 ![回路図](ここに回路図画像（orgel_SW_F002A_16_NATURE.png）のURL)
