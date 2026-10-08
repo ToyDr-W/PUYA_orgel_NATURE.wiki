@@ -19,7 +19,7 @@ Welcome to the PUYA_orgel_NATURE wiki!
 市販モジュール（YUSIJIE-H1）では対応できなかった「ホーホケキョ」という鳴き声の実現を目指し、マイコン換装による実装を行いました。
 
 <p align="center">
-<img alt="251002_NAture (2)" src="https://github.com/user-attachments/assets/0476beb9-4562-4b9c-b7d3-7e2e37b254ad" width="80%">
+<img alt="251002_NAture (2)" src="https://github.com/user-attachments/assets/0476beb9-4562-4b9c-b7d3-7e2e37b254ad" width="45%">
 </p>
 
 - **orgel_SW_F002A_16_NATURE** : 16ピンPY32F002Aを採用、「ホーホケキョ」の鳴き声は SPIフラッシュに収録。
