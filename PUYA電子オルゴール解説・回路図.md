@@ -70,6 +70,7 @@ Welcome to the PUYA_orgel_NATURE wiki!
 
 
 ### ⚙ 回路図 (Circuit Schematic)
+
 <p align="center">
   <img src="https://github.com/user-attachments/assets/966e4f2a-4537-497e-960d-8edc3a5c2fe4" alt="回路図 (Circuit Schematic)" width="80%">
   <br>
@@ -79,6 +80,7 @@ Welcome to the PUYA_orgel_NATURE wiki!
 
 
 ### 🗺 基板レイアウト (PCB Layout)
+
 <p align="center">
   <img src="https://github.com/user-attachments/assets/bb09a58f-aa8c-4b2a-9c6d-67f1e5b91eb4" alt="回路図 (Circuit Schematic)" width="80%">
   <br>
@@ -86,6 +88,51 @@ Welcome to the PUYA_orgel_NATURE wiki!
 </p>
 <br>
 
+
+### 💡 プロトタイプは おにぎりケース
+1. **プロトタイプ**: リサイクルおもちゃは見た目のデザインも重要、可愛い おにぎりケースに組み込み。
+2. **CVDチューニング**: プロジェクトのメインソースでタッチセンスの微調整が可能。
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/36ef7815-7113-41d0-aee8-45531e684696" alt="251011_NATURE" width="45%">
+  <br>
+<img width="30%" alt="251006_NATURE_test" src="https://github.com/user-attachments/assets/94728c0f-bdd7-4268-8369-996000fa6fae">
+<img width="30%" alt="251008_NATURE" src="https://github.com/user-attachments/assets/4cf59e92-6775-41a3-8a09-04fc3db3d0bb">
+  <br>
+  <br>
+  <a href="https://github.com/user-attachments/files/33226192/260123_CVD_tuning.xlsx"> <img src="https://github.com/user-attachments/assets/8fd872db-1e5b-4e5b-bf23-ab00baff6ac0" alt="251008_CVD_tuning" width="45%">
+       <br>▶️ ここをクリックすると、エクセル表をダウンロードできる
+</a>
+  <br>
+  <br>
+  <a href="https://youtu.be/nDzyxNxgCoU?si=-bdgiRvxjjMFzNJV">
+ <img src="https://github.com/user-attachments/assets/65468f8d-1609-4c43-92fb-1ea15366466a" alt="260930_prototype" width="45%">
+       <br>▶️ YouTubeで動作確認動画を再生する
+  </a>
+</p>
+
+---
+
+## 🔄 改訂履歴 (Change Log)
+
+<details>
+<summary>クリックして詳細を展開 / Click to view details</summary>
+
+### 📄 更新情報
+- **2026/9/28 (Rev 1.1)**: 一部バグ修正とアップデート。
+- **2026/9/12*: 初版リリース。SW1、CdS、CVD0によるトリガー動作確認。
+
+</details>
+
+---
+
+## 📄 参考文献・リンク
+*※外部サイトは Ctrl（MacはCmd）キーを押しながらクリックすると別タブで開けます。*
+
+- **開発者ブログ**: [PUYA電子オルゴールVer1_4 (ADPCMをサポート) - 名張市つつじが丘おもちゃ病院 ↗](https://tutujith.blog.fc2.com/blog-entry-1077.html)
+- **解説ブログ**: [おもちゃ修理「電子カルテ」（ToyDr.わたなべ個人ブログ） ↗](https://blog.canpan.info/charts/archive/527)
+- **開発環境・基板設計ツール**: Keil MDK uVision5 / EasyEDA STD / JLCPCB
+- **EasyEDA チュートリアル**: [ 日本語での導入チュートリアル ↗ ](https://youtu.be/f1jv_B2dU3c?si=TX5pJxuUM355UPdr)
 ---
 
 ## ⚡ CVDタッチセンスとコスト
