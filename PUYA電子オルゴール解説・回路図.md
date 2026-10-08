@@ -18,14 +18,14 @@ Welcome to the PUYA_orgel_NATURE wiki!
 ## 🛠 プロジェクトの概要と特徴
 市販モジュール（YUSIJIE-H1）では対応できなかった「ホーホケキョ」という鳴き声の実現を目指し、マイコン換装による実装を行いました。
 
-<p align="center">
-<img alt="251002_NAture (2)" src="https://github.com/user-attachments/assets/0476beb9-4562-4b9c-b7d3-7e2e37b254ad" width="45%">
-</p>
-
 - **orgel_SW_F002A_16_NATURE** : 16ピンPY32F002Aを採用、「ホーホケキョ」の鳴き声は SPIフラッシュに収録。
 - **特上レベルの音質**：SYSCLK 48MHz、PWM周期は 21μs、PWMステップ数 999 などの優れた設計。
 - **楽しく遊べる設計**：タクトSW、CVDタッチセンス、LED点滅をサポート。
 - **省エネ・省コスト**：電力消費効率に優れた BTL=3 出力で、100均のおにぎり容器に収まる省スペース設計。
+
+<p align="center">
+<img alt="251002_NAture (2)" src="https://github.com/user-attachments/assets/0476beb9-4562-4b9c-b7d3-7e2e37b254ad" width="45%">
+</p>
 
 ---
 
