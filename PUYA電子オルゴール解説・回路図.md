@@ -121,8 +121,7 @@ Welcome to the PUYA_orgel_NATURE wiki!
 <summary>クリックして詳細を展開 / Click to view details</summary>
 
 ### 📄 更新情報
-- **2026/6/6 (Rev 1.1)**: 一部バグ修正とアップデート。
-- **2025/12/20*: 初版リリース。SW1、CVD0による入力操作 および LED点滅確認。
+- **2026/10/14*: 初版リリース。SW1、CVD0による入力操作 および LED点滅確認。
 
 </details>
 
