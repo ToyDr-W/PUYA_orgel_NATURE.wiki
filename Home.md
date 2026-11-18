@@ -104,7 +104,7 @@ Welcome to the PUYA_orgel_NATURE wiki!
   <br>
   <br>
   <a href="https://github.com/user-attachments/files/33226192/260123_CVD_tuning.xlsx"> <img src="https://github.com/user-attachments/assets/8fd872db-1e5b-4e5b-bf23-ab00baff6ac0" alt="251008_CVD_tuning" width="45%">
-       <br>▶️ ここをクリックすると、エクセル表をダウンロードできる
+       <br><em>▶️ ここをクリックすると、エクセル表をダウンロードできる</em>
 </a>
   <br>
   <br>
